@@ -14,5 +14,5 @@ Match:
 Player:
 
 * User
-* current_rank
+* current_rank [9p, 8p, ... 1p, 9d, 8d, ..., 1d, 1k, 2k, ... 20k]
 * availability_review
