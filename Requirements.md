@@ -7,7 +7,7 @@ Funcionalidades:
 
 * Subida de ficheros sgf y gestión de ficheros. El modelo File de django puede manejar esto perfectamente.
 * Gestión de usuarios. Un mismo usuario será revisor y podrá enviar partidas para revisar. User de django.
-* Formulario sign in: correo, password, usuario, nivel KGS (o equivalente, http://www.google.com/url?q=http%3A%2F%2Fsenseis.xmp.net%2F%3FRankWorldwideComparison&sa=D&sntz=1&usg=AFQjCNHzwoZaAEEwXAfYealalvjUz4wz2A), dispuesto a revisar (x por semana).
+* Formulario sign in: correo, password, usuario, nivel KGS (o equivalente, [Tabla de equivalencia](http://www.google.com/url?q=http%3A%2F%2Fsenseis.xmp.net%2F%3FRankWorldwideComparison&sa=D&sntz=1&usg=AFQjCNHzwoZaAEEwXAfYealalvjUz4wz2A)), dispuesto a revisar (x por semana).
 * Login por correo y password.
 * Formulario para subir partida para revisar: user blanco, nivel blanco, user negro, nivel blanco, tag (opcional), fichero .sgf
 * Lista de partidas por revisar para asignarse (restricción de 3 niveles?)
