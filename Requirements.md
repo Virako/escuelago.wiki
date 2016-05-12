@@ -10,6 +10,7 @@ Funcionalidades:
 * Formulario sign in: correo, password, usuario, nivel KGS (o equivalente, poner tabla), dispuesto a revisar (x por semana).
 * Login por correo y password.
 * Formulario para subir partida para revisar: user blanco, nivel blanco, user negro, nivel blanco, tag (opcional), fichero .sgf
+* Lista de partidas por revisar para asignarse (restricción de 3 niveles?)
 * Formulario para subir partida revisada: seleccionar partida asignada y subir fichero.
 * Lista/tabla de partidas revisadas: 
   * posibilidad de ordenar por nivel jugador, nivel revisor, fecha.
