@@ -1,7 +1,7 @@
 Match:
 
-* black_gamer
-* white_gamer
+* black_player
+* white_player
 * black_rank
 * white_rank
 * komi/handicap
@@ -11,7 +11,7 @@ Match:
 * status [waiting, reviewing, reviewed]
 * last_date
 
-Gamer:
+Player:
 
 * User
 * current_rank
