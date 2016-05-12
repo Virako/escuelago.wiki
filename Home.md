@@ -1,1 +1,3 @@
-Welcome to the escuelago wiki!
+[[Requirements|requirements]]
+
+[[Models|models]]
